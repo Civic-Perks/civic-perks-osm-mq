@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "MQ",
+  "name": "Martinique"
+ },
+ "at": "2026-12-07T19:51:24Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 11730,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11730,
+   "bytes": 811496,
+   "south": 14.0099,
+   "north": 15.2975
+  }
+ ],
+ "bytes": 811496,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 679,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 679,
+    "bytes": 50137,
+    "south": 14.3886,
+    "north": 14.8774
+   }
+  ],
+  "bytes": 50137,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-mq",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 821
+}
